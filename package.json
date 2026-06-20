@@ -17,7 +17,7 @@
 	"main": "unplugin-mantine-autoload-css.js",
 	"repository": {
 		"type": "git",
-		"url": "git@github.com:Grawl/unplugin-mantine-autoload-css.git"
+		"url": "git+https://github.com/Grawl/unplugin-mantine-autoload-css.git"
 	},
 	"bugs": {
 		"url": "https://github.com/Grawl/unplugin-mantine-autoload-css/issues"
